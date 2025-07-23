@@ -1,8 +1,32 @@
-placeholder
 # Lutris
+- we ***must*** select a lutris default runner before installation. Open 'Lutris Settings' > 'Runners' > 'Wine Options', and then select a wine or proton version known to work. proton GE 9.27 or above is confirmed working, as is Proton Experimental. This is a lutris limitation, the YAML script will not allow us to define versions that are not in the API. If you do not have options you like, use [Proton Plus](https://github.com/Vysp3r/protonplus) to manage runners easily.
+[todo, add image of buttons to click]
+- by website or lutris app, browse for add a game, 'DCS World', then select the '```wine``` **SA-OB (chaos)**' version and press install. read prompts carefully if presented, then continue here if successful.
+> [!note]
+> If this fails, check your runner from step 1, or proceed to [Troubleshooting](https://github.com/ChaosRifle/DCS-on-Linux/wiki/Troubleshooting)
+- go to [Finalizing install](https://github.com/ChaosRifle/DCS-on-Linux/wiki/Installation/#finalizing-install), you are now nearly done!
 # Wine
 # Steam
 > [!note]
 > (date unknown) **Opentrack requires the game be installed to your home-folder drive**
 > - opentrack proton appid hooking only works on the home-folder drive. it does **not** check other drives with steam app-manifests.
 > - if you intend to use opentrack, you **must** use your home folder drive with steam.
+
+
+# Finalizing install
+### contents:
+- Mod Manager
+- SRS
+- Head Tracking
+
+
+
+It is ***highly*** recommended you use a mod manager if you will be modding the game due to core DCS issues, and linux case-folding issues.
+Use of a mod manager will aid in installing other programs, such as SRS hooks, make running of tools like shader delete scripts or texture fixers more convenient / easier to remember, and allow a clean install for each update to mitigate issues of DCS when patched.
+
+We recommend [Limo](https://github.com/limo-app/limo/wiki). The flatpak will work just fine.
+
+# Next Steps
+- Voice activation
+- joystick utilities
+- 
