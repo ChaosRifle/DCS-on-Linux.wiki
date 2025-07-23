@@ -1,4 +1,5 @@
 # Lutris install issues
+
 # Wine install issues
 # Steam install issues
 > [!note]
@@ -9,4 +10,18 @@
 
 # DCS issues
 ## recent news/issues
+## known issues
+ - game launches with a black box
+this is the launcher, it doesnt render properly. use launch parameter '--no-launcher' or an options.lua. 
 ## troubleshooting steps
+
+## troubleshooting resources
+### a list of all the recommended information currently available (@ me or make a PR if you find something useful!)
+if something is missing, it is either deliberately left out, or not yet discovered.
+- Budderpards [guide](https://github.com/budderpard/DCS_Standalone_on_linux/tree/master?tab=readme-ov-file)
+- live chat [matrix](https://matrix.to/#/#dcs-on-linux:matrix.org) community if this page or the above guide does not work
+- Deleterium's [updated](https://github.com/deleterium/dcs_on_linux) version of zoq2's guide
+
+old resources that contain a lot of outdated or less useful/duplicate information, but may be of use for extended troubleshooting in edge cases.
+- hoggit [wiki](https://wiki.hoggitworld.com/view/DCS_on_linux)
+- proton [issues](https://github.com/ValveSoftware/Proton/issues/1722) if you are in a pinch, a pain to search but occasionally useful
