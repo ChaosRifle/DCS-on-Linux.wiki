@@ -7,7 +7,7 @@
 # Lutris
 - 1: we ***must*** select a lutris default runner before installation. Open 'Lutris Settings' > 'Runners' > 'Wine Options', and then select a wine or proton version known to work. proton GE 9.27 or above is confirmed working, as is Proton Experimental. Unfortunately the YAML lutris uses will not allow us to define versions that are not in the API (or on your machine), so you must do this to ensure a reasonable version is used.
 > [!note]
-> - If you do not have options you like, use [Proton Plus](https://github.com/Vysp3r/protonplus) to manage runners easily.
+> - If you do not have runners you like, use [Proton Plus](https://github.com/Vysp3r/protonplus) to manage runners easily.
 > - Alternatively, drop runners in ```~/.local/share/lutris/runners/``` if you know what you are doing
 [todo, add image of buttons to click]
 - 2: by website or lutris app, browse for add a game, 'DCS World', then select the '```wine``` **SA-OB (chaos)**' version and press install. read prompts carefully if presented, then continue here if successful.
