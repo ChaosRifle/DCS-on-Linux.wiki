@@ -14,6 +14,7 @@
  - game launches with a black box
 this is the launcher, it doesnt render properly. use launch parameter '--no-launcher' or an options.lua. 
 ## troubleshooting steps
+- puffy non-continuous contrails and smoke trails. Currently unfixable, however there is a lead on starting opentrack in the same prefix, first, somehow fixing it, but turning the entire game green. Investigation required.
 
 ## troubleshooting resources
 ### a list of all the recommended information currently available (@ me or make a PR if you find something useful!)
