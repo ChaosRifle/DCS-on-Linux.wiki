@@ -3,9 +3,9 @@ Join the [matrix](https://matrix.to/#/#dcs-on-linux:matrix.org) server for more 
 
 ## Contents
 ### Installation:
-* Lutris
-* Wine
-* Steam
+* [Lutris](https://github.com/ChaosRifle/DCS-on-Linux/wiki/Installation#lutris)
+* [Wine](https://github.com/ChaosRifle/DCS-on-Linux/wiki/Installation#wine)
+* [Steam](https://github.com/ChaosRifle/DCS-on-Linux/wiki/Installation#steam)
 
 ### Troubleshooting
 * All/Multiple
