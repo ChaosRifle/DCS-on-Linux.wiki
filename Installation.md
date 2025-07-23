@@ -38,4 +38,3 @@ We recommend [Limo](https://github.com/limo-app/limo/wiki). The flatpak will wor
 # Next Steps
 - Voice activation
 - joystick utilities
-- 
