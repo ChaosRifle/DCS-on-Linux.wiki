@@ -27,14 +27,15 @@
 - Mod Manager
 - SRS
 - Head Tracking
-
-
-
-It is ***highly*** recommended you use a mod manager if you will be modding the game due to core DCS issues, and linux case-folding issues.
-Use of a mod manager will aid in installing other programs, such as SRS hooks, make running of tools like shader delete scripts or texture fixers more convenient / easier to remember, and allow a clean install for each update to mitigate issues of DCS when patched.
+> [!warning]
+> - It is ***highly*** recommended you use a mod manager if you will be modding the game ***at all***, due to both core DCS, and linux case-folding, issues. This is more serious than on windows, I(Chaos) would not recommend modding the game in any way, even saved-games, without a mod manager due to these problems. In some cases, troubleshooting can become near impossible.
+> - Use of a mod manager will aid in installing other programs, such as SRS hooks, make running of tools more convenient / easier to remember, and allow a clean install for each update to mitigate issues of DCS when patched.
 
 We recommend [Limo](https://github.com/limo-app/limo/wiki). The flatpak will work just fine.
 
-# Next Steps
+
+### You are now done, enjoy your flights! You may opt to check out [Optional Extras](https://github.com/ChaosRifle/DCS-on-Linux/wiki/Installation/#optional-extras)
+
+# Optional Extras
 - Voice activation
 - joystick utilities
