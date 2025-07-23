@@ -1,3 +1,9 @@
+# Select an installation method
+- [Lutris](https://github.com/ChaosRifle/DCS-on-Linux/wiki/Installation/#Lutris) [ recommended ]
+- [Wine](https://github.com/ChaosRifle/DCS-on-Linux/wiki/Installation/#Wine) [ placeholder ]
+- [Steam](https://github.com/ChaosRifle/DCS-on-Linux/wiki/Installation/#Steam) [ placeholder ]
+
+
 # Lutris
 - we ***must*** select a lutris default runner before installation. Open 'Lutris Settings' > 'Runners' > 'Wine Options', and then select a wine or proton version known to work. proton GE 9.27 or above is confirmed working, as is Proton Experimental. This is a lutris limitation, the YAML script will not allow us to define versions that are not in the API. If you do not have options you like, use [Proton Plus](https://github.com/Vysp3r/protonplus) to manage runners easily.
 [todo, add image of buttons to click]
