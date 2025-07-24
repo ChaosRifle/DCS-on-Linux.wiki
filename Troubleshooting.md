@@ -13,9 +13,9 @@
 ## known issues
  - game launches with a black box
 this is the launcher, it doesnt render properly. use launch parameter '--no-launcher' or an options.lua. 
-## troubleshooting steps
-- puffy non-continuous contrails and smoke trails. Currently unfixable, however there is a lead on starting opentrack in the same prefix, first, somehow fixing it, but turning the entire game green. Investigation required. Current work to resolve this [here](https://github.com/doitsujin/dxvk/issues/4327#issuecomment-3109439142).
+ - puffy non-continuous contrails and smoke trails. Currently unfixable, however there is a lead on starting opentrack in the same prefix, first, somehow fixing it, but turning the entire game green. Investigation required. Current work to resolve this [here](https://github.com/doitsujin/dxvk/issues/4327#issuecomment-3109439142).
 
+## troubleshooting steps
 ## troubleshooting resources
 ### a list of all the recommended information currently available (@ me or make a PR if you find something useful!)
 if something is missing, it is either deliberately left out, or not yet discovered.
