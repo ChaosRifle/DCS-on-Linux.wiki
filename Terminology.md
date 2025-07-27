@@ -1,6 +1,6 @@
 # DCS terms:
 ### IC (integrity check)
-
+### ED (eagle dynamics, developer of the game)
 
 # Linux terms:
 
