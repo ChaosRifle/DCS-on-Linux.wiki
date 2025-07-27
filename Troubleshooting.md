@@ -8,7 +8,7 @@
 
 # Steam install issues
 > [!important]
-> (date unknown) **Opentrack requires the game be installed to your home-folder drive**
+> #### (date unknown) **Opentrack requires the game be installed to your home-folder drive**
 > - opentrack proton appid hooking only works on the home-folder drive. it does **not** check other drives with steam app-manifests.
 > - if you intend to use opentrack, you **must** use your home folder drive with steam.
 
@@ -18,7 +18,7 @@
 
 # Linux issues
 > [!important]
-> (1970/01/01) **[case-folding](https://github.com/ChaosRifle/DCS-on-Linux/wiki/Terminology#case-folding-case-insensitivity-for-file-systems)**
+> #### (1970/01/01) **[case-folding](https://github.com/ChaosRifle/DCS-on-Linux/wiki/Terminology#case-folding-case-insensitivity-for-file-systems)**
 > - use of a mod manager or case-folding filesystem/directory can help avoid crashes and bugs when you modify your files. Troubleshooting this is next to impossible, so preventative action like use of a mod manager or specialized filesystem is critical. 
 > - this can cause bugs or crashes the moment you modify your game files. Windows games expect only one file of a given name to exist, however when you paste files in a directory, sometimes a user didnt use an identical capitalization. This means the game gets both, and can run the wrong file, or, crash. 
 
@@ -26,11 +26,11 @@
 ## recent news/issues
 ## known issues
 > [!important]
-> (2024/07/12) **game launches to a black window**
+> #### (2024/07/12) **game launches to a black window**
 > - this is the launcher, it doesn't render properly. use launch parameter '--no-launcher' or an options.lua 
 
 > [!important]
-> - (date unknown) **puffy non-continuous contrails and smoke trails**
+> - #### (date unknown) **puffy non-continuous contrails and smoke trails**
 > - Currently unfixable, however there is a lead on starting opentrack in the same prefix, first, somehow fixing it, but turning the entire game green. Investigation required. Current work to resolve this [here](https://github.com/doitsujin/dxvk/issues/4327#issuecomment-3109439142).
 
 ## troubleshooting steps
