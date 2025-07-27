@@ -98,16 +98,22 @@ We recommend [Limo](https://github.com/limo-app/limo/wiki). The flatpak will wor
 - opentrack linux
 - opentrack windows inside dcs prefix
 - linuxtrack
-the star-citizen Linux User Group maintains an excellent wiki on headtrackers, more info can be found on their wiki, [here](https://github.com/starcitizen-lug/knowledge-base/wiki/Head-Tracking)
+- other: the star-citizen Linux User Group maintains an excellent wiki on headtrackers, more info can be found on their wiki, [here](https://github.com/starcitizen-lug/knowledge-base/wiki/Head-Tracking)
 
 ### opentrack linux
 > [!note]
 > this segment is incomplete
-#### wine
-#### [umu](https://github.com/ChaosRifle/DCS-on-Linux/wiki/Terminology#umu-standalone-proton) proton
-#### steam users
+
+#### contents:
+- wine runner
+- umu runner
+- steam runner
+
+#### wine runner
+#### [umu](https://github.com/ChaosRifle/DCS-on-Linux/wiki/Terminology#umu-standalone-proton) proton runner
+#### steam runner
 select the proton version used
-# ## ### 
+
 [you are now done with headtracking, handy link to next section](https://github.com/ChaosRifle/DCS-on-Linux/wiki/Installation#udev-rules)
 
 ### opentrack windows inside dcs prefix
