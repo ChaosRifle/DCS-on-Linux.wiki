@@ -20,6 +20,8 @@
 ### [case-folding](https://github.com/ChaosRifle/DCS-on-Linux/wiki/Terminology#case-folding-case-insensitivity-for-file-systems)
 use of a mod manager or case-folding filesystem/directory can help avoid crashes and bugs when you modify your files. Troubleshooting this is next to impossible, so preventative action like use of a mod manager or specialized filesystem is critical. 
 
+this can cause bugs or crashes the moment you modify your game files. Windows games expect only one file of a given name to exist, however when you paste files in a directory, sometimes a user didnt use an identical capitalization. This means the game gets both, and can run the wrong file, or, crash. 
+
 # DCS issues
 ## recent news/issues
 ## known issues
