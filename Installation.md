@@ -7,12 +7,19 @@
 
 
 # Lutris
-- 1: we ***must*** select a lutris default runner before installation. Open 'Lutris Settings' > 'Runners' > 'Wine Options', and then select a wine or proton version known to work. proton GE 9.27 or above is confirmed working, as is Proton Experimental. Unfortunately the YAML lutris uses will not allow us to define versions that are not in the API (or on your machine), so you must do this to ensure a reasonable version is used.
+- 1: we ***must*** select a lutris default runner before installation. Open 'Lutris Settings' [1] > 'preferences' [2] > 'Runners' [3] > 'Wine Options' [4] > set 'wine version' to a [known working runner](https://github.com/ChaosRifle/DCS-on-Linux/wiki/Troubleshooting#known-working-runners) [5] > 'save' [6]. Unfortunately, the YAML lutris uses will not allow us to define versions that are not in the API (or on your machine), so you must do this to ensure a functional version is used. Lutris needs to add more, and relevant, runners to wine in their API.
+<img alt="image" src="https://github.com/user-attachments/assets/763eef37-5260-4f92-98a9-1deb5c9406e8" />
+
 > [!note]
 > - If you do not have runners you like, use [Proton Plus](https://github.com/Vysp3r/protonplus) to manage runners easily.
 > - Alternatively, drop runners in ```~/.local/share/lutris/runners/``` if you know what you are doing
-[todo, add image of buttons to click]
-- 2: by website or lutris app, browse for add a game, 'DCS World', then select the '```wine``` **SA-OB (DoL)**' version and press install. read prompts carefully if presented, then continue here if successful.
+
+- 2: by website or lutris app, browse for add a game, 'DCS World', then select the '```wine``` **SA-OB (DoL)**' version and press install. read next caution below example image, then follow installer prompts carefully if presented.
+<img alt="image" src="https://github.com/user-attachments/assets/8892d8e7-169c-4ae6-b16e-fb2474cfb302" />
+
+> [!caution]
+> set your install path in the lutris window. DO NOT CHANGE THE PATH in the dcs installer window, leave that default!
+
 > [!note]
 > If this fails, check your runner from step 1, or proceed to [Troubleshooting](https://github.com/ChaosRifle/DCS-on-Linux/wiki/Troubleshooting)
 - 3: go to [Finalizing install](https://github.com/ChaosRifle/DCS-on-Linux/wiki/Installation/#finalizing-install), you are now nearly done!
