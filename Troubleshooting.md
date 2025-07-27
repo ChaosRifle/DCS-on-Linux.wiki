@@ -1,5 +1,6 @@
 # Lutris install issues
 > [!important]
+> #### (date unknown) **lutris fails to launch game after install**
 > - unchecking "install files now" during the installation process will require you to manually run the updater, because the lutris installer we provide uses dcs.exe instead of dcs_updater.exe, and while we do provide an alternate-launch config for updating, if the main exe is not there, lutris will never offer the alternate exe's. 
 > - To fix this: click DCS World in Lutris > up arrow to the right of the wine icon > "run EXE inside Wine prefix" > Choose the DCS_updater.exe in the game directory
 > <img width="285" height="208" alt="image" src="https://github.com/user-attachments/assets/934fb4bc-166b-473c-b02c-beea9830f731" />
@@ -30,7 +31,7 @@
 > - this is the launcher, it doesn't render properly. use launch parameter '--no-launcher' or an options.lua 
 
 > [!important]
-> - #### (date unknown) **puffy non-continuous contrails and smoke trails**
+> #### (date unknown) **puffy non-continuous contrails and smoke trails**
 > - Currently unfixable, however there is a lead on starting opentrack in the same prefix, first, somehow fixing it, but turning the entire game green. Investigation required. Current work to resolve this [here](https://github.com/doitsujin/dxvk/issues/4327#issuecomment-3109439142).
 
 ## troubleshooting steps
