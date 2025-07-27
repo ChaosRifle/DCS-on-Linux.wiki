@@ -94,23 +94,27 @@ We recommend [Limo](https://github.com/limo-app/limo/wiki). The flatpak will wor
 
 
 ## Headtracking
-#### contents:
-- opentrack linux
-- opentrack windows inside dcs prefix
-- linuxtrack
+#### Choose your headtracker:
+- [opentrack linux](https://github.com/ChaosRifle/DCS-on-Linux/wiki/Installation/#opentrack-linux)
+- [opentrack windows](https://github.com/ChaosRifle/DCS-on-Linux/wiki/Installation/#opentrack-windows-inside-dcs-prefix) inside dcs prefix
+- [linuxtrack](https://github.com/ChaosRifle/DCS-on-Linux/wiki/Installation/#linuxtrack)
 - other: the star-citizen Linux User Group maintains an excellent wiki on headtrackers, more info can be found on their wiki, [here](https://github.com/starcitizen-lug/knowledge-base/wiki/Head-Tracking)
 
 ### opentrack linux
 > [!note]
 > this segment is incomplete
 
-#### contents:
-- wine runner
-- umu runner
-- steam runner
+#### choose your runner type:
+- [wine](https://github.com/ChaosRifle/DCS-on-Linux/wiki/Installation#wine-runner) runner
+- [umu](https://github.com/ChaosRifle/DCS-on-Linux/wiki/Installation#umu-proton-runner) runner
+- [steam](https://github.com/ChaosRifle/DCS-on-Linux/wiki/Installation#steam-runner) runner
 
 #### wine runner
+[you are now done with headtracking, handy link to next section](https://github.com/ChaosRifle/DCS-on-Linux/wiki/Installation#udev-rules)
+
 #### [umu](https://github.com/ChaosRifle/DCS-on-Linux/wiki/Terminology#umu-standalone-proton) proton runner
+[you are now done with headtracking, handy link to next section](https://github.com/ChaosRifle/DCS-on-Linux/wiki/Installation#udev-rules)
+
 #### steam runner
 select the proton version used
 
