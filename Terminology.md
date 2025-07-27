@@ -5,7 +5,7 @@
 # Linux terms:
 ### case-folding (case-insensitivity for file systems)
 linux is case sensitive, while windows is case IN-sensitive. This means we can have file.txt and File.txt in the same folder
-See [Troubleshooting](https://github.com/ChaosRifle/DCS-on-Linux/wiki/Troubleshooting/#case-folding) for solutions.
+See [Troubleshooting](https://github.com/ChaosRifle/DCS-on-Linux/wiki/Troubleshooting#19700101-case-folding) for solutions.
 
 # Limo terms:
 
