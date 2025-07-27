@@ -3,7 +3,7 @@
 ### ED (eagle dynamics, developer of the game)
 
 # Linux terms:
-
+### case-folding
 # Limo terms:
 
 # SRS terms:
