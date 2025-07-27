@@ -10,7 +10,7 @@ See [Troubleshooting](https://github.com/ChaosRifle/DCS-on-Linux/wiki/Troublesho
 
 # Limo terms:
 
-# Lutris terms
+# Lutris terms:
 
 # Wine terms:
 
