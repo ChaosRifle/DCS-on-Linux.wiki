@@ -1,3 +1,10 @@
+#### contents:
+- [Terminology](https://github.com/ChaosRifle/DCS-on-Linux/wiki/Knowledge-Base/#terminology)
+- [Information](https://github.com/ChaosRifle/DCS-on-Linux/wiki/Knowledge-Base/#information)
+
+#
+# Terminology
+#
 # DCS terms:
 ### IC (integrity check)
 ### ED (eagle dynamics, developer of the game)
@@ -18,3 +25,8 @@ See [Troubleshooting](https://github.com/ChaosRifle/DCS-on-Linux/wiki/Troublesho
 > [!note]
 > proton **IS** wine, modified. everything from wine mirrored in proton. 
 ### UMU (standalone proton)
+
+
+#
+# Information
+#
