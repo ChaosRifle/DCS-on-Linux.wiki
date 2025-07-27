@@ -40,6 +40,10 @@
 - Proton 9.27 GE
 - Proton Expirimental
 
+#### current required launch arguments
+- ``WINE_SIMULATE_WRITECOPY=1`` for F4's hbui.exe to work correctly
+- ``WINEDLLOVERRIDES='wbemprox=n'`` for .. some reason. If you remember, ping chaos or open a PR.
+
 ## troubleshooting resources
 ### a list of all the recommended information currently available (@ me or make a PR if you find something useful!)
 If something is missing, it is probably deliberately left out.
