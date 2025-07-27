@@ -1,5 +1,5 @@
 # DCS terms:
-- IC (integrity check)
+### IC (integrity check)
 
 
 # Linux terms:
