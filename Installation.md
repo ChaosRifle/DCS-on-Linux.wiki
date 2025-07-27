@@ -14,15 +14,21 @@
 > - If you do not have runners you like, use [Proton Plus](https://github.com/Vysp3r/protonplus) to manage runners easily.
 > - Alternatively, drop runners in ```~/.local/share/lutris/runners/``` if you know what you are doing
 
-- 2: by website or lutris app, browse for add a game, 'DCS World', then select the '```wine``` **SA-OB (DoL)**' version and press install. read next caution below example image, then follow installer prompts carefully if presented.
+- 2: by website or lutris app, browse for add a game, 'DCS World', then select the '```wine``` **SA-OB (DoL)**' version and press install. 
 <img alt="image" src="https://github.com/user-attachments/assets/8892d8e7-169c-4ae6-b16e-fb2474cfb302" />
+
+- 3: set your path here in the lutris menu, and absolutely nowhere else. DCS installer will ask if you want to change it later, you will leave the value as default.
+<img alt="image" src="https://github.com/user-attachments/assets/85ab9027-ec4f-4738-8063-4e04500553c1" />
 
 > [!caution]
 > set your install path in the lutris window. DO NOT CHANGE THE PATH in the dcs installer window, leave that default!
 
+- 4: follow installer prompts carefully if any are presented
+
 > [!note]
-> If this fails, check your runner from step 1, or proceed to [Troubleshooting](https://github.com/ChaosRifle/DCS-on-Linux/wiki/Troubleshooting)
-- 3: go to [Finalizing install](https://github.com/ChaosRifle/DCS-on-Linux/wiki/Installation/#finalizing-install), you are now nearly done!
+> If the game is not launching to main menu now, check your runner from step 1, or proceed to [Troubleshooting](https://github.com/ChaosRifle/DCS-on-Linux/wiki/Troubleshooting)
+
+- 5: close your game client if you tested it, and go to [Finalizing install](https://github.com/ChaosRifle/DCS-on-Linux/wiki/Installation/#finalizing-install), you are now nearly done!
 
 
 
