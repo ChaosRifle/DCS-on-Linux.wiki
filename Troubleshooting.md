@@ -16,6 +16,10 @@
 
 # SRS issues
 
+# Linux issues
+### case-folding
+use of a mod manager or case-folding filesystem/directory can help avoid crashes and bugs when you modify your files. Windows games expect only one file of a given name to exist, however when you paste files in a directory, sometimes a user didnt use an identical capitalization. This results in you having file.txt and File.txt in the same folder. Best case: the game loads only one and continues to work, however may have loaded the wrong file. Worst case: the game outright crashes now because it was returned both files, and did not know how to deal with that. Troubleshooting this is next to impossible, so preventative action like use of a mod manager or specialized filesystem is critical. 
+
 # DCS issues
 ## recent news/issues
 ## known issues
