@@ -17,7 +17,7 @@
 # SRS issues
 
 # Linux issues
-### [case-folding](https://github.com/ChaosRifle/DCS-on-Linux/wiki/Troubleshooting/#case-folding)
+### [case-folding](https://github.com/ChaosRifle/DCS-on-Linux/wiki/Terminology#case-folding-case-insensitivity-for-file-systems)
 use of a mod manager or case-folding filesystem/directory can help avoid crashes and bugs when you modify your files. Troubleshooting this is next to impossible, so preventative action like use of a mod manager or specialized filesystem is critical. 
 
 # DCS issues
