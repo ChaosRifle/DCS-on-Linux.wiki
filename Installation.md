@@ -12,7 +12,7 @@
 > - If you do not have runners you like, use [Proton Plus](https://github.com/Vysp3r/protonplus) to manage runners easily.
 > - Alternatively, drop runners in ```~/.local/share/lutris/runners/``` if you know what you are doing
 [todo, add image of buttons to click]
-- 2: by website or lutris app, browse for add a game, 'DCS World', then select the '```wine``` **SA-OB (chaos)**' version and press install. read prompts carefully if presented, then continue here if successful.
+- 2: by website or lutris app, browse for add a game, 'DCS World', then select the '```wine``` **SA-OB (DoL)**' version and press install. read prompts carefully if presented, then continue here if successful.
 > [!note]
 > If this fails, check your runner from step 1, or proceed to [Troubleshooting](https://github.com/ChaosRifle/DCS-on-Linux/wiki/Troubleshooting)
 - 3: go to [Finalizing install](https://github.com/ChaosRifle/DCS-on-Linux/wiki/Installation/#finalizing-install), you are now nearly done!
@@ -21,15 +21,16 @@
 
 
 # Wine
-> [!caution]
+> [!note]
 > this segment is incomplete
+
 - X: go to [Finalizing install](https://github.com/ChaosRifle/DCS-on-Linux/wiki/Installation/#finalizing-install), you are now nearly done!
 
 
 
 
 # Steam
-> [!caution]
+> [!note]
 > this segment is incomplete
 
 > [!important]
@@ -56,8 +57,9 @@
 
 
 ## Mod Manager
-> [!caution]
+> [!note]
 > this segment is incomplete
+
 We recommend [Limo](https://github.com/limo-app/limo/wiki). The flatpak will work just fine.
 
 
@@ -68,9 +70,9 @@ We recommend [Limo](https://github.com/limo-app/limo/wiki). The flatpak will wor
 - 1: Under this repo's /tools folder, you will find the above scripts/fonts. download them or git clone the repo
 - 2: ***edit the scripts*** to use your game paths
 - 3: if using a tool like [Limo](https://github.com/limo-app/limo), you may opt to add these scripts to your App > tools section to make remembering/launching them easier
-- 4: rename the included font file to ``seguisym.ttf`` or grab a copy from a windows vm/machine in ``C:/Windows/Fonts``
-- 5: run ``texturefixer.sh`` This breaks texture [IC](https://github.com/ChaosRifle/DCS-on-Linux/wiki/Terminology#ic-integrity-check) when flying those aircraft.
-- 6: install the font file
+- 4: run ``texturefixer.sh`` This breaks texture [IC](https://github.com/ChaosRifle/DCS-on-Linux/wiki/Terminology#ic-integrity-check) when flying those aircraft.
+- 5: AH-64 users: rename the included font file to ``seguisym.ttf`` or grab a copy of the real font from a windows VM or machine in ``C:/Windows/Fonts``
+- 6: AH-64 users: install the font file
 > [!note]
 > **you must run the texture fixer every time you update/repair the game**
 
@@ -99,23 +101,33 @@ We recommend [Limo](https://github.com/limo-app/limo/wiki). The flatpak will wor
 the star-citizen Linux User Group maintains an excellent wiki on headtrackers, more info can be found on their wiki, [here](https://github.com/starcitizen-lug/knowledge-base/wiki/Head-Tracking)
 
 ### opentrack linux
+> [!note]
+> this segment is incomplete
 #### wine
 #### [umu](https://github.com/ChaosRifle/DCS-on-Linux/wiki/Terminology#umu-standalone-proton) proton
 #### steam users
 select the proton version used
-[headtracking complete, handy link to next segment](https://github.com/ChaosRifle/DCS-on-Linux/wiki/Installation#udev-rules)
+# ## ### 
+[you are now done with headtracking, handy link to next section](https://github.com/ChaosRifle/DCS-on-Linux/wiki/Installation#udev-rules)
 
 ### opentrack windows inside dcs prefix
-[headtracking complete, handy link to next segment](https://github.com/ChaosRifle/DCS-on-Linux/wiki/Installation#udev-rules)
+> [!note]
+> this segment is incomplete
+
+[you are now done with headtracking, handy link to next section](https://github.com/ChaosRifle/DCS-on-Linux/wiki/Installation#udev-rules)
 
 ### linuxtrack
-[headtracking complete, handy link to next segment](https://github.com/ChaosRifle/DCS-on-Linux/wiki/Installation#udev-rules)
+> [!note]
+> this segment is incomplete
+
+[you are now done with headtracking, handy link to next section](https://github.com/ChaosRifle/DCS-on-Linux/wiki/Installation#udev-rules)
 
 
 ## UDEV rules
+> [!note]
+> this segment is incomplete
 
-
-## You are now done, enjoy your flights! You may opt to check out [Optional Extras](https://github.com/ChaosRifle/DCS-on-Linux/wiki/Installation/#optional-extras)
+# You are now done, enjoy your flights! You may opt to check out [Optional Extras](https://github.com/ChaosRifle/DCS-on-Linux/wiki/Installation/#optional-extras)
 
 
 
@@ -127,7 +139,13 @@ select the proton version used
 - [VR](https://github.com/ChaosRifle/DCS-on-Linux/wiki/Installation/#vr)
 
 ## Voice Activation
+> [!note]
+> this segment is incomplete
 
 ## Joystick Utilities
+> [!note]
+> this segment is incomplete
 
 ## VR
+> [!note]
+> this segment is incomplete
