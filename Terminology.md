@@ -1,6 +1,7 @@
 # DCS terms:
 ### IC (integrity check)
 ### ED (eagle dynamics, developer of the game)
+### SRS (Simple Radio Standalone, by Ciribob)
 
 # Linux terms:
 ### case-folding (case-insensitivity for file systems)
@@ -9,8 +10,6 @@ See [Troubleshooting](https://github.com/ChaosRifle/DCS-on-Linux/wiki/Troublesho
 
 # Limo terms:
 
-# SRS terms:
-### SRS (Simple Radio Standalone, by Ciribob)
 # lutris terms
 
 # Wine terms:
