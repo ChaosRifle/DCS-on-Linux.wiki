@@ -1,3 +1,4 @@
+# Live chat [matrix](https://matrix.to/#/#dcs-on-linux:matrix.org) community for any and all questions
 # Lutris install issues
 > [!important]
 > #### (date unknown) **lutris fails to launch game after install**
