@@ -43,7 +43,7 @@
 
 # Finalizing install
 (highly recommended but not technically required to run the game)
-### contents:
+#### contents:
 - [Mod Manager](https://github.com/ChaosRifle/DCS-on-Linux/wiki/Installation/#mod-manager)
 - [Fixer scripts](https://github.com/ChaosRifle/DCS-on-Linux/wiki/Installation/#Fixer-scripts)
 - [SRS](https://github.com/ChaosRifle/DCS-on-Linux/wiki/Installation/#srs)
@@ -96,7 +96,7 @@ We recommend [Limo](https://github.com/limo-app/limo/wiki). The flatpak will wor
 - opentrack linux
 - opentrack windows inside dcs prefix
 - linuxtrack
-the star-citizen Linux User Group maintains an excellent wiki on headtrackers, more info can be found [there](https://github.com/starcitizen-lug/knowledge-base/wiki/Head-Tracking)
+the star-citizen Linux User Group maintains an excellent wiki on headtrackers, more info can be found on their wiki, [here](https://github.com/starcitizen-lug/knowledge-base/wiki/Head-Tracking)
 
 ### opentrack linux
 #### wine
@@ -122,10 +122,12 @@ select the proton version used
 
 # Optional Extras
 #### contents:
-- Voice activation
-- joystick utilities
-
+- [Voice activation](https://github.com/ChaosRifle/DCS-on-Linux/wiki/Installation/#voice-activation)
+- [joystick utilities](https://github.com/ChaosRifle/DCS-on-Linux/wiki/Installation/#joystick-utilities)
+- [VR](https://github.com/ChaosRifle/DCS-on-Linux/wiki/Installation/#vr)
 
 ## Voice Activation
 
 ## Joystick Utilities
+
+## VR
