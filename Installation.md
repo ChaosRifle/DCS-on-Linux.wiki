@@ -46,6 +46,33 @@
 > [!note]
 > this segment is incomplete
 
+#### choose an install method:
+- [standalone via steam](https://github.com/ChaosRifle/DCS-on-Linux/wiki/Installation/#standalone-via-steam-add-non-steam-game) (add non-steam game)
+- [dcs world steam edition](https://github.com/ChaosRifle/DCS-on-Linux/wiki/Installation/#dcs-world-steam-edition-the-actual-steam-game) (the actual steam game)
+
+
+
+## standalone via steam (add non-steam game)
+> [!note]
+> this segment is a stub, less support is offered for this method, and it is far more manually involved than other methods. please only choose this if you are okay with this, as support for this method is limited
+
+- 1: manually download the game installer
+- 2: in steam, click 'Add a Game' in the bottom left corner > 'Add non-steam game' > select your installer.exe. use a [known working runner](https://github.com/ChaosRifle/DCS-on-Linux/wiki/Troubleshooting#known-working-runners)
+- 3: once it is done install, close it.
+- 4: run [protontricks](https://github.com/Matoking/protontricks) to install ``d3dcompiler_47.dll`` to the prefix, or copy one from a windows box manually (vm's work for this)
+- 5: in steam, set the working directory to the ``bin`` folder and edit the exe to use dcs.exe over dcs_updater.exe
+
+> [!important]
+> you must wrap both paths in double quotes, as they contain spaces
+
+- 6: set your launch argument to ``WINE_SIMULATE_WRITECOPY=1 WINEDLLOVERRIDES='wbemprox=n' %command%``
+- 7: optionally repeat the add steam game and point it to the dcs_updater.exe with argument ``update``, and again for argument ``repair``
+- 8: optionally disable the launcher with flag ``--no-launcher`` or an options.lua that has the setting disabled, if you dislike or have issues with the launcher opening correctly
+- 9: go to [Finalizing install](https://github.com/ChaosRifle/DCS-on-Linux/wiki/Installation/#finalizing-install), you are now nearly done!
+
+
+
+## dcs world steam edition (the actual steam game)
 > [!important]
 > (date unknown) **Opentrack requires the game be installed to your home-folder drive**
 > - opentrack proton appid hooking only works on the home-folder drive. it does **not** check other drives with steam app-manifests.
