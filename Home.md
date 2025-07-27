@@ -13,7 +13,7 @@ Join the [matrix](https://matrix.to/#/#dcs-on-linux:matrix.org) server for more 
 * [steam](https://github.com/ChaosRifle/DCS-on-Linux/wiki/Troubleshooting#lutris-install-issues)
 * [wine](https://github.com/ChaosRifle/DCS-on-Linux/wiki/Troubleshooting#lutris-install-issues)
 * [headtracking](https://github.com/ChaosRifle/DCS-on-Linux/wiki/Troubleshooting#headtracking-issues)
-* [Archive](https://github.com/ChaosRifle/DCS-on-Linux/wiki/Troubleshooting-archive) (all believed outdated advice will be moved here in case it becomes relevant again)
+* [Archive](https://github.com/ChaosRifle/DCS-on-Linux/wiki/Troubleshooting-archive) (all believed-to-be outdated advice archived, just in case)
 
 
 ## News
