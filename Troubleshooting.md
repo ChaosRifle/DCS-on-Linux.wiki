@@ -1,4 +1,18 @@
 # Live chat [matrix](https://matrix.to/#/#dcs-on-linux:matrix.org) community for any and all questions
+#### contents:
+- [Lutris issues](https://github.com/ChaosRifle/DCS-on-Linux/wiki/Troubleshooting#lutris-install-issues)
+- [Wine issues](https://github.com/ChaosRifle/DCS-on-Linux/wiki/Troubleshooting#wine-install-issues)
+- [Steam issues](https://github.com/ChaosRifle/DCS-on-Linux/wiki/Troubleshooting#steam-install-issues)
+- [Headtracking issues](https://github.com/ChaosRifle/DCS-on-Linux/wiki/Troubleshooting#headtracking-issues)
+- [SRS issues](https://github.com/ChaosRifle/DCS-on-Linux/wiki/Troubleshooting#srs-issues)
+- [Linux issues](https://github.com/ChaosRifle/DCS-on-Linux/wiki/Troubleshooting#linux-issues)
+- [DCS issues](https://github.com/ChaosRifle/DCS-on-Linux/wiki/Troubleshooting#dcs-issues)
+- [AMD issues](https://github.com/ChaosRifle/DCS-on-Linux/wiki/Troubleshooting#amd-issues)
+- [NVidia issues](https://github.com/ChaosRifle/DCS-on-Linux/wiki/Troubleshooting#nvidia-issues)
+- [VR issues](https://github.com/ChaosRifle/DCS-on-Linux/wiki/Troubleshooting#vr-issues)
+- [Troubleshooting steps](https://github.com/ChaosRifle/DCS-on-Linux/wiki/Troubleshooting#troubleshooting-steps)
+- [Troubleshooting resources](https://github.com/ChaosRifle/DCS-on-Linux/wiki/Troubleshooting#troubleshooting-resources)
+
 # Lutris install issues
 > [!important]
 > #### (date unknown) **lutris fails to launch game after install**
@@ -69,7 +83,7 @@
 
 # VR issues
 
-# troubleshooting steps
+# Troubleshooting steps
 #### known working runners:
 #### Lutris / Wine
 - Proton 9.27 GE
@@ -80,7 +94,7 @@
 - ``WINE_SIMULATE_WRITECOPY=1`` for F4's hbui.exe to work correctly
 - ``WINEDLLOVERRIDES='wbemprox=n'`` for .. some reason. If you remember, ping chaos or open a PR.
 
-## troubleshooting resources
+# Troubleshooting resources
 ### a list of all the recommended information currently available (@ me or make a PR if you find something useful!)
 If something is missing, it is probably deliberately left out.
 - Budderpards [guide](https://github.com/budderpard/DCS_Standalone_on_linux/tree/master?tab=readme-ov-file)
