@@ -97,10 +97,32 @@
 
 
 ## Mod Manager
-> [!note]
-> this segment is incomplete
+We recommend [Limo](https://github.com/limo-app/limo). The flatpak will work just fine and has no known regressions over native. Limo is arguably the future of modding games on linux, and has a ton of functionality not used in this guide. For additional information, see their [wiki](https://github.com/limo-app/limo/wiki). 
 
-We recommend [Limo](https://github.com/limo-app/limo/wiki). The flatpak will work just fine.
+- 1: create a New Application [1]
+<img alt="limo1" src="https://github.com/user-attachments/assets/4a652c54-57a9-4bf7-9489-959bf9e0966c" />
+
+- 2: fill in the red mandatory fields - you want a Name[2] (your pick), and a Staging Directory[3]. Your staging directory will be where the mods are stored and limo holds its data to be able to cleanly un-mod your games. This should be unique per-game. you may want it on the same drive as your game if you intend to use hardlinks. Mine is ``../modding - limo/dcs staging`` for example, on the same drive as dcs is installed. Command[4] is optional and is used to launch the game. shown in the screenshot is the command to launch lutris and run the game. your number will be different, you can in-lutris, create a desktop icon and edit it to get the values. For steam installs, you would use the steam appid launch if you wanted this.
+<img alt="limo2-3-4" src="https://github.com/user-attachments/assets/378e891a-8ab3-4a06-933b-22cd193ddb0c" />
+
+- 3: select your Deployers tab [5], and then create a New Deployer[6]. This is how and where a mod gets put into the games files. We will make two of them, in steps 4 and 5. Deployers have types. For our purposes, Case Matching or Simple is of note. Case Matching solves the [case-folding](https://github.com/ChaosRifle/DCS-on-Linux/wiki/Troubleshooting#19700101-case-folding) problems, where simple treats it like you just dumped the files in raw. If you use a case-folded game install, it is safe to use simple to slightly speed up mod deployment, otherwise you should use Case-Matching. Deployment type can be Symlink, Hardlink, or Copy. Copy just copies the files over and increases file footprint, however if the files in the game dir are mistakenly modified (ex: you updated the game without uninstalling mods), copy will protect your mods from being mangled.
+<img alt="limo 5-6" src="https://github.com/user-attachments/assets/a0893b39-e214-4753-b0be-bd743dbea84f" />
+
+- 4: create a Saved Games deployer. name it how you like. Case matching unless case-folded FS. any Deployment Method here is acceptable, as accidental overwrite of the file is unlikely. I personally use Hard Link. This points to the DCS Saved Games root folder (in user), the screenshot shows the open beta version Saved Games folder.
+<img alt="limo 6 5" src="https://github.com/user-attachments/assets/d1848d5d-0025-42a5-88f6-52fc3f408718" />
+
+- 5: create a Core Files deployer. name it how you like. Case matching unless case-folded FS. I strongly recommend Copy deployment method as accidental overwrite is a very real possibility by updating the game without un-modding it. File sizes for core files mods are usually pretty small (texture packs, sound packs, small tweaks). This points to the DCS core game files root folder (in program files), the screenshot shows the open beta version Saved Games folder.
+<img alt="limo 6 6" src="https://github.com/user-attachments/assets/72eeccfa-2705-444b-a45a-e7b565fd5954" />
+
+- 6: installing mods can be done by drag and dropping the files into the Limo window. SRS hooks mod is supplied in this repo's code. You should install SRS hooks now if you intend to play multiplayer. Limo mods are just a containing folder to name them, and within are the files that are laid out such that copying the files inside the naming folder will function properly. When installing a mod, you will be able to choose the display name in limo, version, Root Level [7], and Add to Deployer [8]. Root Level [7] just refers to how the mod is packaged. Red text means that folder will be stripped off the top, and its contents used instead. For SavedGames, this should be first green for Mods, Scripts, etc. For Core Files mods, this should be first green on CoreMods, Data, API, bin, Mods, Scripts, etc.
+
+> [!note]
+> srs hooks mod contains an Export.lua, if you plan to use a custom one, you should edit that now.
+<img alt="limo 7" src="https://github.com/user-attachments/assets/6bc84962-b56d-4ce3-9b9d-bbf1345f2ab4" />
+
+> optionally, due to DCS [IC](https://github.com/ChaosRifle/DCS-on-Linux/wiki/Knowledge-Base#ic-integrity-check), you may want multiple modlists. These are called Profiles in limo, at the top center of the main window. When you add a mod to a deployer, you are doing that action on a per-profile basis. Profiles allow you to have any permutation of IC pass or fail to mod to your hearts content.
+
+ - usage: enabling or disabling mods can be done by switching to the Deployers tab and clicking ``Deploy`` or ``Undeploy``. Best practice is to undeploy before running a game update, **especially** if you have Core Files mods.
 
 
 ## Fixer scripts
@@ -109,28 +131,32 @@ We recommend [Limo](https://github.com/limo-app/limo/wiki). The flatpak will wor
 
 - 1: Under this repo's /tools folder, you will find the above scripts/fonts. download them or git clone the repo
 - 2: ***edit the scripts*** to use your game paths
-- 3: if using a tool like [Limo](https://github.com/limo-app/limo), you may opt to add these scripts to your App > tools section to make remembering/launching them easier
+- 3: if using a tool like [Limo](https://github.com/limo-app/limo), you may opt to add these scripts to your App > Tools section to make remembering/launching them easier when you update the game.
 - 4: run ``texturefixer.sh`` This breaks texture [IC](https://github.com/ChaosRifle/DCS-on-Linux/wiki/Terminology#ic-integrity-check) when flying those aircraft.
-- 5: AH-64 users: rename the included font file to ``seguisym.ttf`` or grab a copy of the real font from a windows VM or machine in ``C:/Windows/Fonts``
-- 6: AH-64 users: install the font file
+- 5: AH-64 users: rename the included font file to ``seguisym.ttf`` or grab a copy of the real font from the internet, or a windows box in ``C:/Windows/Fonts``
+- 6: AH-64 users: install the font file to your system
 > [!note]
 > **you must run the texture fixer every time you update/repair the game**
 
 
 ## SRS
-> [!warning]
+> [!caution]
 > SRS v2.1.1.0 is the latest working verion on linux (hotfix required for the dotnet8 rework changes). 
 
-> [!important]
+> [!warning]
 > to get SRS to run, Wine-GE-8.26 is known to work extremely reliably. Versions 9.x and 10.x have been very problematic for many users
+
+> [!note]
+> while not created by DoL, there is a lutris installer that lets you skip to step3 and luckily the runner SRS likes is native to lutris, so they were able to force its use. if you would like to try the automated installer for SRS, it is [here](https://lutris.net/games/dcs-simpleradio-standalone/). We provide no support for use of this, however it should work if you install the hooks from step3
+
 - 1: download SRS's installer.exe from the SRS [releases](https://github.com/ciribob/DCS-SimpleRadioStandalone/releases)
 - 2: choose to either use lutris to install it (remembering to set lutris' default wine runner), or wine standalone, and run the installer like normal
 - 3: use the readme from srs to manually craft the hooks, or, download the 'srs-hooks' folder from this repo
 > [!note]
 > use of a custom export.lua file will be overwritten by this. if you use a custom one, put those changes into this scripts/export.lua file now
-- 4: install the hook files to your DCS 'saved games' folder
+- 4: install the hook files to your DCS 'saved games' folder, preferably with a mod manager.
 > [!caution]
-> manual installation (no mod manager) is NOT recommended due to casefolding issues, and the rare dcs oddity. Please use a mod manager.
+> manual installation (no mod manager) is NOT recommended due to casefolding issues, and the rare dcs oddity. Please use a [mod manager](https://github.com/ChaosRifle/DCS-on-Linux/wiki/Installation#mod-manager).
 
 
 ## Headtracking
