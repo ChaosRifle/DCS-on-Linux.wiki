@@ -35,9 +35,15 @@
 > #### (date unknown) **puffy non-continuous contrails and smoke trails**
 > - Currently unfixable, however there is a lead on starting opentrack in the same prefix, first, somehow fixing it, but turning the entire game green. Investigation required. Current work to resolve this [here](https://github.com/doitsujin/dxvk/issues/4327#issuecomment-3109439142).
 
+> [!important]
+> #### (2024/05/21) **jester ui and other heatblur functions are broken (hbui.exe)**
+> - this all uses a separate .exe running an overlay, see [currently required launch args](https://github.com/ChaosRifle/DCS-on-Linux/wiki/Troubleshooting#current-required-launch-arguments).
+
 # troubleshooting steps
 #### known working runners:
+#### Lutris / Wine
 - Proton 9.27 GE
+#### Steam
 - Proton Expirimental
 
 #### current required launch arguments
