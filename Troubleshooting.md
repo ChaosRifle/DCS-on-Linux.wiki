@@ -21,12 +21,34 @@
 > <img width="285" height="208" alt="image" src="https://github.com/user-attachments/assets/934fb4bc-166b-473c-b02c-beea9830f731" />
 
 # Wine install issues
+> [!important]
+> #### (date unknown) **my devices are showing as xinput (xbox controllers)**
+> - device is not using dinput (direct input) on wine, it is defaulted to xinput because the PID/VID has not explicitly been recognized. 
+> - open Wine Control Panel > Game Controllers > in joystick tab, click the override button to move the devices from xinput to connected. it should now register in the DInput tab.
+
 
 # Steam install issues
 > [!important]
 > #### (date unknown) **Opentrack requires the game be installed to your home-folder drive**
 > - opentrack proton appid hooking only works on the home-folder drive. it does **not** check other drives with steam app-manifests.
 > - if you intend to use opentrack, you **must** use your home folder drive with steam.
+
+> [!important]
+> #### (date unknown) **permanent crashing after a single crash**
+> - If your game crashes in the Steam version, it will permanently fail to start after that. 
+> - remove ``prefix/drive_c/system32/lsteamclient.dll``. It was created in the crash, the game should start back up fine after its gone.
+
+> [!important]
+> #### (date unknown) **crash on F10 keystroke**
+> - the issue is with the F10 keybind specifically. change the keybind.
+
+> [!important]
+> #### (date unknown) **crash on opening communication issue**
+> - the issue is with the keybind specifically. change the keybind.
+
+> [!important]
+> #### (date unknown) **module disabled by user**
+> - caused by porting a standalone config to steam. ``$CONFIG_DIR/enabled.lua`` as reported by deleterium, just delete it for steam use.
 
 # Headtracking issues
 
@@ -68,11 +90,27 @@
 > #### (date unknown) **missing textures**
 > - see [Fixer Scripts](https://github.com/ChaosRifle/DCS-on-Linux/wiki/Installation#fixer-scripts). some files are saved incorrectly and have off-by-ones in the formats. (256 values for 0-255 fields, as an example), others were not sure why. re-saving them fixes this but breaks [Texture IC](https://github.com/ChaosRifle/DCS-on-Linux/wiki/Knowledge-Base#ic-integrity-check). You will need to run the fixer script every time you update/repair the game.
 
+> [!important]
+> #### (date unknown) **fx_5_0 error shaders not compiling**
+> - d3dcompiler_47.dll is missing. winetricks or protontricks it.
+
+> [!important]
+> #### (date unknown) **can log in but have black screen on game start (not launcher)**
+> - copy ``$CORE_FILES/bin/webrtc_plugin.dll`` to ``$CORE_FILES/webrtc_plugin.dll`` or create a symlink
+
+> [!important]
+> #### (date unknown) **game wont launch**
+> - WINEDLLOVERRIDES are needed, specifically ``wbemprox=n`` and in rare cases ``msdmo=n``. see [current required overrides](https://github.com/ChaosRifle/DCS-on-Linux/wiki/Troubleshooting#current-required-launch-arguments) for the usual list.
+
 # AMD issues
 
 > [!important]
 > (date unknown) **screen flashes black every couple of frames**
-> This is a known problem with RDNA3 based AMD GPUs. It can be fixed by adding ``RADV_DEBUG=llvm`` to your launch parameters.
+> - This is a known problem with RDNA3 based AMD GPUs. It can be fixed by adding ``RADV_DEBUG=llvm`` to your launch parameters.
+
+> [!important]
+> (date unknown) **framerate goes down after opening F10 map**
+> - the map loads a bunch of textures, this is probably vram exhaustion you are experiencing. lower your settings or try to run on wined3d to see if it helps. wined3d has its own issues. steam param: ``PROTON_USE_WINED3D=1``
 
 # Nvidia issues
 
@@ -84,7 +122,7 @@
 # VR issues
 
 # Troubleshooting steps
-#### known working runners:
+## known working runners:
 #### Lutris / Wine
 - Proton 9.27 GE
 #### Steam
@@ -93,6 +131,9 @@
 #### current required launch arguments
 - ``WINE_SIMULATE_WRITECOPY=1`` for F4's hbui.exe to work correctly
 - ``WINEDLLOVERRIDES='wbemprox=n'`` for .. some reason. If you remember, ping chaos or open a PR.
+
+## Logs
+
 
 # Troubleshooting resources
 ### a list of all the recommended information currently available (@ me or make a PR if you find something useful!)
