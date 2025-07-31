@@ -22,16 +22,3 @@ Join the [matrix](https://matrix.to/#/#dcs-on-linux:matrix.org) server for more 
 
 ### General News
 > none
-
-### AMD News
-
-> [!caution]
-> (date unknown) **screen flashes black every couple of frames**
-> This is a known problem with RDNA3 based AMD GPUs. It can be fixed by adding ``RADV_DEBUG=llvm`` to your launch parameters.
-
-### Nvidia News
-
-> [!caution]
-> (date unknown) **vram exhaustion issues causing severe FPS drops**
-> - there is no known fix for the exhaustion issues, as DCS doesn't respect requests to limit VRAM properly. 
-> - mitigation is possible by lowering VRAM requirements with inferior textures. 
