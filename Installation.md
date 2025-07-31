@@ -134,7 +134,7 @@ We recommend [Limo](https://github.com/limo-app/limo). The flatpak will work jus
 - 3: if using a tool like [Limo](https://github.com/limo-app/limo), you may opt to add these scripts to your App > Tools section to make remembering/launching them easier when you update the game.
 - 4: run ``texturefixer.sh`` This breaks texture [IC](https://github.com/ChaosRifle/DCS-on-Linux/wiki/Terminology#ic-integrity-check) when flying those aircraft.
 - 5: AH-64 users: rename the included font file to ``seguisym.ttf`` or grab a copy of the real font from the internet, or a windows box in ``C:/Windows/Fonts``
-- 6: AH-64 users: install the font file to your system
+- 6: AH-64 users: install the font file to your prefix's ``drive_c/windows/fonts/`` folder
 > [!note]
 > **you must run the texture fixer every time you update/repair the game**
 
