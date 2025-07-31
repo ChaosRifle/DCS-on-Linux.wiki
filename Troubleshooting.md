@@ -24,9 +24,15 @@
 > - use of a mod manager or case-folding filesystem/directory can help avoid crashes and bugs when you modify your files. Troubleshooting this is next to impossible, so preventative action like use of a mod manager or specialized filesystem is critical. 
 > - this can cause bugs or crashes the moment you modify your game files. Windows games expect only one file of a given name to exist, however when you paste files in a directory, sometimes a user didnt use an identical capitalization. This means the game gets both, and can run the wrong file, or, crash. 
 
+> [!important]
+> #### (date unknown) **input devices not showing up in DCS, even though it shows in game controller testing applications?**
+> - UDEV rules, documentation [here](https://www.man7.org/linux/man-pages/man7/udev.7.html) and guide [here](https://github.com/ChaosRifle/DCS-on-Linux/wiki/Installation#udev-rules)
+
+> [!important]
+> #### (date unknown) **input devices working at all on linux, but functions on other machines**
+> - UDEV rules, documentation [here](https://www.man7.org/linux/man-pages/man7/udev.7.html) and guide [here](https://github.com/ChaosRifle/DCS-on-Linux/wiki/Installation#udev-rules)
+
 # DCS issues
-## recent news/issues
-## known issues
 > [!important]
 > #### (2024/07/12) **game launches to a black window**
 > - this is the launcher, it doesn't render properly. use launch parameter '--no-launcher' or an options.lua 
@@ -38,6 +44,30 @@
 > [!important]
 > #### (2024/05/21) **jester ui and other heatblur functions are broken (hbui.exe)**
 > - this all uses a separate .exe running an overlay, see [currently required launch args](https://github.com/ChaosRifle/DCS-on-Linux/wiki/Troubleshooting#current-required-launch-arguments).
+
+> [!important]
+> #### (date unknown) **error 500 when launching the game**
+> - this is caused by system clock being off from what is expected by looking at your IP address. 
+> - If you duel-boot, set your bios to use UTC and ensure windows uses offset to UTC instead of the bios clock. (search for "How to Fix Windows and Linux Showing Different Times" if you don't know how to)
+
+> [!important]
+> #### (date unknown) **missing textures**
+> - see [Fixer Scripts](https://github.com/ChaosRifle/DCS-on-Linux/wiki/Installation#fixer-scripts). some files are saved incorrectly and have off-by-ones in the formats. (256 values for 0-255 fields, as an example), others were not sure why. re-saving them fixes this but breaks [Texture IC](https://github.com/ChaosRifle/DCS-on-Linux/wiki/Knowledge-Base#ic-integrity-check). You will need to run the fixer script every time you update/repair the game.
+
+# AMD issues
+
+> [!important]
+> (date unknown) **screen flashes black every couple of frames**
+> This is a known problem with RDNA3 based AMD GPUs. It can be fixed by adding ``RADV_DEBUG=llvm`` to your launch parameters.
+
+# Nvidia issues
+
+> [!important]
+> (date unknown) **vram exhaustion issues causing severe FPS drops**
+> - there is no known fix for the exhaustion issues, as DCS doesn't respect requests to limit VRAM properly. 
+> - mitigation is possible by lowering VRAM requirements with inferior textures. 
+
+# VR issues
 
 # troubleshooting steps
 #### known working runners:
