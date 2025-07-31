@@ -25,7 +25,9 @@ Join the [matrix](https://matrix.to/#/#dcs-on-linux:matrix.org) server for more 
 
 ### AMD News
 
-> none
+> [!caution]
+> (date unknown) **screen flashes black every couple of frames**
+> This is a known problem with RDNA3 based AMD GPUs. It can be fixed by adding ``RADV_DEBUG=llvm`` to your launch parameters.
 
 ### Nvidia News
 
