@@ -14,7 +14,7 @@
 > - If you do not have runners you like, use [Proton Plus](https://github.com/Vysp3r/protonplus) to manage runners easily.
 > - Alternatively, drop runners in ```~/.local/share/lutris/runners/``` if you know what you are doing
 
-- 2: by website or lutris app, browse for add a game, 'DCS World', then select the '```wine``` **SA-OB (DoL)**' version and press install. 
+- 2: by website or lutris app, browse for add a game, 'DCS World', then select the '```wine``` **DoL Community Choice (Latest)**' version and press install. 
 <img alt="image" src="https://github.com/user-attachments/assets/8892d8e7-169c-4ae6-b16e-fb2474cfb302" />
 
 - 3: set your path here in the lutris menu, and absolutely nowhere else. DCS installer will ask if you want to change it later, you will leave the value as default.
