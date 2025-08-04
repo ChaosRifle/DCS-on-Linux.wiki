@@ -143,7 +143,7 @@ We recommend [Limo](https://github.com/limo-app/limo). The flatpak will work jus
 
 ## SRS
 > [!caution]
-> SRS v2.1.1.0 is the latest working verion on linux (hotfix required for the dotnet8 rework changes). 
+> SRS v2.1.1.0 is the latest known working verion on linux, check [troubleshooting for info](https://github.com/ChaosRifle/DCS-on-Linux/wiki/Troubleshooting#20250525-srs-version-22xx-and-up-do-not-function). 
 
 > [!warning]
 > to get SRS to run, Wine-GE-8.26 is known to work extremely reliably. Versions 9.x and 10.x have been very problematic for many users
