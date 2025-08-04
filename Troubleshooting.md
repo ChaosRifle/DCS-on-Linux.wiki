@@ -53,6 +53,9 @@
 # Headtracking issues
 
 # SRS issues
+> [!important]
+> #### (2025/05/25) **srs version 2.2.x.x and up do not function**
+> - the dotnet8 refactor appears to have removed the fix from [issue 621](https://github.com/ciribob/DCS-SimpleRadioStandalone/issues/621), resulting in it no longer working. other info can be found in the srs discord on [this thread](https://discord.com/channels/298054423656005632/1391492248574885918).
 
 # Linux issues
 > [!important]
