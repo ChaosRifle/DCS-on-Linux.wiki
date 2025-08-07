@@ -128,8 +128,9 @@
 ## known working runners:
 #### Lutris / Wine
 - Proton 9.27 GE
+- Wine 10.12
 #### Steam
-- Proton Expirimental
+- Proton Experimental (2025/07/27)
 
 #### current required launch arguments
 - ``WINE_SIMULATE_WRITECOPY=1`` for F4's hbui.exe to work correctly
