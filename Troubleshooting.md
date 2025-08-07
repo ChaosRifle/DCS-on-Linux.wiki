@@ -79,6 +79,7 @@
 > [!important]
 > #### (date unknown) **puffy non-continuous contrails and smoke trails**
 > - Currently unfixable, however there is a lead on starting opentrack in the same prefix, first, somehow fixing it, but turning the entire game green. Investigation required. Current work to resolve this [here](https://github.com/doitsujin/dxvk/issues/4327#issuecomment-3109439142).
+> - (2025/08/07) steam version running Proton Experimental appears to fix this issue now
 
 > [!important]
 > #### (2024/05/21) **jester ui and other heatblur functions are broken (hbui.exe)**
