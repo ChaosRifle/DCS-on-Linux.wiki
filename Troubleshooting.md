@@ -106,6 +106,11 @@
 > #### (date unknown) **game wont launch**
 > - WINEDLLOVERRIDES are needed, specifically ``wbemprox=n`` and in rare cases ``msdmo=n``. see [current required overrides](https://github.com/ChaosRifle/DCS-on-Linux/wiki/Troubleshooting#current-required-launch-arguments) for the usual list.
 
+> [!important]
+> #### (date unknown) **AH-64D Apache crashes game when you slot in**
+> - missing font ``seguisym.ttf``, either get a copy from a VM/box/internet (stored in ``C:/Windows/Fonts``) or rename an existing font with the required symbols
+> - install the font file to your prefix's drive_c/windows/fonts/ folder
+
 # AMD issues
 
 > [!important]
