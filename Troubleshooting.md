@@ -109,7 +109,7 @@
 > [!important]
 > #### (date unknown) **AH-64D Apache crashes game when you slot in**
 > - missing font ``seguisym.ttf``, either get a copy from a VM/box/internet (stored in ``C:/Windows/Fonts``) or rename an existing font with the required symbols
-> - install the font file to your prefix's drive_c/windows/fonts/ folder
+> - install the font file to your prefix's ``drive_c/windows/fonts/`` folder
 
 # AMD issues
 
