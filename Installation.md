@@ -1,7 +1,7 @@
 # Select an installation method
 - [Lutris](https://github.com/ChaosRifle/DCS-on-Linux/wiki/Installation/#Lutris) [ recommended ]
-- [Wine](https://github.com/ChaosRifle/DCS-on-Linux/wiki/Installation/#Wine) [ placeholder ]
-- [Steam](https://github.com/ChaosRifle/DCS-on-Linux/wiki/Installation/#Steam) [ placeholder ]
+- [Wine](https://github.com/ChaosRifle/DCS-on-Linux/wiki/Installation/#Wine) [ incomplete ]
+- [Steam](https://github.com/ChaosRifle/DCS-on-Linux/wiki/Installation/#Steam) [ partially incomplete ]
 
 
 
@@ -47,7 +47,7 @@
 
 #### choose an install method:
 - [standalone via steam](https://github.com/ChaosRifle/DCS-on-Linux/wiki/Installation/#standalone-via-steam-add-non-steam-game) (add non-steam game)
-- [dcs world steam edition](https://github.com/ChaosRifle/DCS-on-Linux/wiki/Installation/#dcs-world-steam-edition-the-actual-steam-game) (the actual steam game) [placeholder]
+- [dcs world steam edition](https://github.com/ChaosRifle/DCS-on-Linux/wiki/Installation/#dcs-world-steam-edition-the-actual-steam-game) (the actual steam game) [incomplete]
 
 
 
@@ -163,16 +163,16 @@ We recommend [Limo](https://github.com/limo-app/limo). The flatpak will work jus
 
 ## Headtracking
 #### Choose your headtracker:
-- [opentrack linux](https://github.com/ChaosRifle/DCS-on-Linux/wiki/Installation/#opentrack-linux)
-- [opentrack windows](https://github.com/ChaosRifle/DCS-on-Linux/wiki/Installation/#opentrack-windows-inside-dcs-prefix) inside dcs prefix
-- [linuxtrack](https://github.com/ChaosRifle/DCS-on-Linux/wiki/Installation/#linuxtrack)
+- [opentrack linux](https://github.com/ChaosRifle/DCS-on-Linux/wiki/Installation/#opentrack-linux) [ incomplete ]
+- [opentrack windows](https://github.com/ChaosRifle/DCS-on-Linux/wiki/Installation/#opentrack-windows-inside-dcs-prefix) inside dcs prefix [ incomplete ]
+- [linuxtrack](https://github.com/ChaosRifle/DCS-on-Linux/wiki/Installation/#linuxtrack) [ incomplete ]
 - other: the star-citizen Linux User Group maintains an excellent wiki on headtrackers, more info can be found on their wiki, [here](https://github.com/starcitizen-lug/knowledge-base/wiki/Head-Tracking)
 
 ### opentrack linux
 > [!note]
 > this segment is incomplete
 
-#### choose your runner type:
+#### choose your game install type:
 - [wine](https://github.com/ChaosRifle/DCS-on-Linux/wiki/Installation#wine-runner) runner
 - [umu](https://github.com/ChaosRifle/DCS-on-Linux/wiki/Installation#umu-proton-runner) runner
 - [steam](https://github.com/ChaosRifle/DCS-on-Linux/wiki/Installation#steam-runner) runner
@@ -202,8 +202,28 @@ select the proton version used
 
 
 ## UDEV rules
-> [!note]
-> this segment is incomplete
+udev rules are used to set permissions and operation mode of a device.
+
+- 1: use a premade udev rule, or, create a new file named ``97-yournamehere.rules`` (the number defines load order, just set it in the 90's) 
+> [!tip]
+> the repo contains pre-made rules in the repo's ``udev`` folder
+- 2: edit the rule to work for your device if needed (please let us know if pre-made rules do not work on your hardware), where idVendor & idProduct are your $VID & $PID. documentation for udev [here](https://www.man7.org/linux/man-pages/man7/udev.7.html). If you need help, join the [matrix](https://matrix.to/#/#dcs-on-linux:matrix.org) server. your file contents should look similar to the following:
+```
+# Custom Joystick Udev Rules
+
+# Virpil
+ACTION=="add", \
+  ATTRS{idVendor}=="3344", ATTRS{idProduct}=="*", \
+  MODE="0660", ENV{ID_INPUT_JOYSTICK}="1", TAG+="uaccess", \
+  RUN+="/usr/bin/evdev-joystick --e %E{DEVNAME} --d 0"
+```
+
+> [!tip]
+> to identify your stick/throttle/pedals VID:PID, run ``lsusb`` in terminal. the output will look like the following: ``Bus ### Device ###: ID $VID:$PID $DeviceName``
+
+- 3: move the file into ``/etc/udev/rules.d/``
+- 4: reload your rules by running ``udevadm control --reload && udevadm trigger`` in terminal. you will need to replug your devices. Alternatively, restart your system.
+
 
 # You are now done, enjoy your flights! You may opt to check out [Optional Extras](https://github.com/ChaosRifle/DCS-on-Linux/wiki/Installation/#optional-extras)
 
@@ -212,13 +232,26 @@ select the proton version used
 
 # Optional Extras
 #### contents:
-- [Voice activation](https://github.com/ChaosRifle/DCS-on-Linux/wiki/Installation/#voice-activation)
-- [joystick utilities](https://github.com/ChaosRifle/DCS-on-Linux/wiki/Installation/#joystick-utilities)
-- [VR](https://github.com/ChaosRifle/DCS-on-Linux/wiki/Installation/#vr)
+- [Voice activation](https://github.com/ChaosRifle/DCS-on-Linux/wiki/Installation/#voice-activation) [ incomplete ]
+- [joystick utilities](https://github.com/ChaosRifle/DCS-on-Linux/wiki/Installation/#joystick-utilities) [ incomplete ]
+- [VR](https://github.com/ChaosRifle/DCS-on-Linux/wiki/Installation/#vr) [ incomplete ]
 
 ## Voice Activation
 > [!note]
 > this segment is incomplete
+
+#### Choose your voice input software:
+- [LinVAM](https://github.com/ChaosRifle/DCS-on-Linux/wiki/Installation/#LinVAM) [ incomplete ]
+- [VoiceAttack with modified speech model](https://github.com/ChaosRifle/DCS-on-Linux/wiki/Installation/#VoiceAttack-with-modified-speech-model) [ partially incomplete ]
+
+#### LinVAM
+linVAM is a community project, housed [here](https://github.com/stele95/LinVAM)
+
+#### [VoiceAttack](https://voiceattack.com/) with modified speech model
+> [!tip]
+> VA is not free, nor is it made for linux. if you want to go this route, please use the trial to ensure you are satisfied with the results.
+
+- until someone has time to make a proper writeup here, vsTerminus has a great writeup on this [here](https://gist.github.com/vsTerminus/bf4f0247d75b7c0b747ab04bb34a0999)
 
 ## Joystick Utilities
 > [!note]
