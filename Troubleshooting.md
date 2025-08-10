@@ -145,11 +145,14 @@
 #### Steam
 - Proton Experimental (2025/07/27)
 
+
 #### current required launch arguments
 - ``WINE_SIMULATE_WRITECOPY=1`` for F4's hbui.exe to work correctly
 - ``WINEDLLOVERRIDES='wbemprox=n'`` for .. some reason. If you remember, ping chaos or open a PR.
 
 ## Logs
+- dcs: ``drive_c/users/$USERNAME/Saved Games/DCS World/Logs/dcs.log``
+- proton: set env vars ``PROTON_LOG=1`` and ``PROTON_LOG_DIR=$path-to-desired-directory/`` to dump to said location
 
 
 # Troubleshooting resources
