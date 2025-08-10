@@ -29,11 +29,6 @@
 
 # Steam install issues
 > [!important]
-> #### (date unknown) **Opentrack requires the game be installed to your home-folder drive**
-> - opentrack proton appid hooking only works on the home-folder drive. it does **not** check other drives with steam app-manifests.
-> - if you intend to use opentrack, you **must** use your home folder drive with steam.
-
-> [!important]
 > #### (date unknown) **permanent crashing after a single crash**
 > - If your game crashes in the Steam version, it will permanently fail to start after that. 
 > - remove ``prefix/drive_c/system32/lsteamclient.dll``. It was created in the crash, the game should start back up fine after its gone.
@@ -51,6 +46,10 @@
 > - caused by porting a standalone config to steam. ``$CONFIG_DIR/enabled.lua`` as reported by deleterium, just delete it for steam use.
 
 # Headtracking issues
+> [!important]
+> #### (date unknown) **Opentrack requires the game be installed to your home-folder drive**
+> - opentrack proton appid hooking only works on the home-folder drive. it does **not** check other drives with steam app-manifests.
+> - if you intend to use opentrack, you **must** use your home folder drive with steam.
 
 # SRS issues
 > [!important]
