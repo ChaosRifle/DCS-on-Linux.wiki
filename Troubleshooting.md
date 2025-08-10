@@ -15,9 +15,9 @@
 
 # Lutris install issues
 > [!important]
-> #### (date unknown) **lutris fails to launch game after install**
-> - unchecking "install files now" during the installation process will require you to manually run the updater, because the lutris installer we provide uses dcs.exe instead of dcs_updater.exe, and while we do provide an alternate-launch config for updating, if the main exe is not there, lutris will never offer the alternate exe's. 
-> - To fix this: click DCS World in Lutris > up arrow to the right of the wine icon > "run EXE inside Wine prefix" > Choose the DCS_updater.exe in the game directory
+> #### (date unknown) **lutris fails to launch game after install when un-checking install files now**
+> - unchecking "install files now" during the installation process will require you to manually run the updater, because the lutris installer we provide uses dcs.exe instead of dcs_updater.exe. While we do provide an alt-launch config for updating, if the main exe is not there, lutris has a bug where it never offers the alt-launch menu 
+> - To fix this: put the dcs.exe file in the right spot. either move a copy of the game files into the prefix, or, click ``DCS World`` in Lutris > ``up arrow to the right of the wine icon`` > ``run EXE inside Wine prefix`` > Choose ``DCS_updater.exe`` in the game directory and run the updater manually. alternatively, delete the prefix/files and resintall via lutris without unchecking the install files button.
 > <img width="285" height="208" alt="image" src="https://github.com/user-attachments/assets/934fb4bc-166b-473c-b02c-beea9830f731" />
 
 # Wine install issues
