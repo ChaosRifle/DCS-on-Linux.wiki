@@ -172,7 +172,7 @@ We recommend [Limo](https://github.com/limo-app/limo). The flatpak will work jus
 - install opentrack from [its repo](https://github.com/opentrack/opentrack/wiki/Building-on-Linux), the AUR, or the [SC-LuG version](https://github.com/Priton-CE/opentrack-StarCitizen/blob/master/README.md) that has extra features/fixes (mainly umu). Follow the instructions provided at those links for the installation process, and continue here for setup
 
 > [!note]
-> - the images provided in the next segment are using a build from SC-LuG, if your UI looks slightly different, that is why.
+> the images provided in the next segment are using a build from SC-LuG, if your UI looks slightly different, that is why.
 
 #### select how your game was installed:
 - [wine](https://github.com/ChaosRifle/DCS-on-Linux/wiki/Installation#wine-runner) runner
