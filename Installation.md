@@ -163,36 +163,79 @@ We recommend [Limo](https://github.com/limo-app/limo). The flatpak will work jus
 
 ## Headtracking
 #### Choose your headtracker:
-- [opentrack linux](https://github.com/ChaosRifle/DCS-on-Linux/wiki/Installation/#opentrack-linux) [ incomplete ]
-- [opentrack windows](https://github.com/ChaosRifle/DCS-on-Linux/wiki/Installation/#opentrack-windows-inside-dcs-prefix) inside dcs prefix [ incomplete ]
+- [opentrack linux](https://github.com/ChaosRifle/DCS-on-Linux/wiki/Installation/#opentrack-linux) [ recommended ]
+- [opentrack windows](https://github.com/ChaosRifle/DCS-on-Linux/wiki/Installation/#opentrack-windows-inside-dcs-prefix) inside dcs prefix [ incomplete, sub-optimal ]
 - [linuxtrack](https://github.com/ChaosRifle/DCS-on-Linux/wiki/Installation/#linuxtrack) [ incomplete ]
 - other: the star-citizen Linux User Group maintains an excellent wiki on headtrackers, more info can be found on their wiki, [here](https://github.com/starcitizen-lug/knowledge-base/wiki/Head-Tracking)
 
 ### opentrack linux
-> [!note]
-> this segment is incomplete
+- install opentrack from [its repo](https://github.com/opentrack/opentrack/wiki/Building-on-Linux), the AUR, or the [SC-LuG version](https://github.com/Priton-CE/opentrack-StarCitizen/blob/master/README.md) that has extra features/fixes (mainly umu). Follow the instructions provided at those links for the installation process, and continue here for setup
 
-#### choose your game install type:
+> [!note]
+> - the images provided in the next segment are using a build from SC-LuG, if your UI looks slightly different, that is why.
+
+#### select how your game was installed:
 - [wine](https://github.com/ChaosRifle/DCS-on-Linux/wiki/Installation#wine-runner) runner
 - [umu](https://github.com/ChaosRifle/DCS-on-Linux/wiki/Installation#umu-proton-runner) runner
 - [steam](https://github.com/ChaosRifle/DCS-on-Linux/wiki/Installation#steam-runner) runner
 
 #### wine runner
+- 1: select your input method[1] (how you detect your head)
+- 2: select output method of``Wine -- Windows layer for Unix``[2]
+- 3: open the output method configuration menu[3]
+- 4: select the identical version of wine[4] your game install uses.
+- 5: point opentrack to your game prefix[5]
+- 6: set esync and fsync[6] to be identical to your game installs configuration (usually both enabled)
+- 7: select the output protocol[7] that your game should see. (usually this is ``Both``)
+<img alt="opentrack wine" src="https://github.com/user-attachments/assets/63b2e1ef-6506-4cda-b41a-cfcc312384a9" />
+
 [you are now done with headtracking, handy link to next section](https://github.com/ChaosRifle/DCS-on-Linux/wiki/Installation#udev-rules)
 
-#### [umu](https://github.com/ChaosRifle/DCS-on-Linux/wiki/Terminology#umu-standalone-proton) proton runner
+
+#### umu proton runner
+- 1: select your input method[1] (how you detect your head)
+- 2: select output method of``Wine -- Windows layer for Unix``[2]
+- 3: open the output method configuration menu[3]
+- 4: select the identical version of proton[4] your game install uses.
+- 5: point opentrack to your game prefix[5]
+- 6: set esync and fsync[6] to be identical to your game install's configuration (usually both enabled)
+- 7: select the output protocol[7] that your game should see. (usually this is ``Both``)
+- 8: set your game client launch parameters to have the umu PROTON_VERB environment variable ``PROTON_VERB=runinprefix`` ``GAMEID=umu-dcs``
+<img src="https://github.com/user-attachments/assets/8aa92951-fb5e-4637-9c4c-13ac34e7afa9" />
+
 [you are now done with headtracking, handy link to next section](https://github.com/ChaosRifle/DCS-on-Linux/wiki/Installation#udev-rules)
+
 
 #### steam runner
-select the proton version used
+> [!caution]
+> opentrack appid hooking is flawed, see [troubleshooting](https://github.com/ChaosRifle/DCS-on-Linux/wiki/Troubleshooting#date-unknown-opentrack-requires-the-game-be-installed-to-your-home-folder-drive)
+
+- 1: select your input method[1] (how you detect your head)
+- 2: select output method of``Wine -- Windows layer for Unix``[2]
+- 3: open the output method configuration menu[3]
+- 4: select the identical version of proton[4] your game install uses.
+- 5: set the steamapp id for dcs[5] (223750)
+- 6: set esync and fsync[6] to be identical to your game install's configuration (usually both enabled)
+- 7: select the output protocol[7] that your game should see. (usually this is ``Both``)
+<img alt="opentrack steam" src="https://github.com/user-attachments/assets/d764df23-3327-4ecb-bec3-d644ca35a2a1" />
 
 [you are now done with headtracking, handy link to next section](https://github.com/ChaosRifle/DCS-on-Linux/wiki/Installation#udev-rules)
+
 
 ### opentrack windows inside dcs prefix
 > [!note]
 > this segment is incomplete
 
+> [!tip]
+> this method has significant overhead compared to native, especially for cpu heavy stuff like ai-track. 
+> if you *must* use this because native is somehow broken *and* you want to use cpu-heavy features, running both native and windows in prefix by using UDP input on windows and UDP output on native will actually be lighter weight overall and thus your game will run with higher fps. we recommend avoiding in-prefix windows opentrack where possible but acknowledge native does break, necessitating this
+
+- 1: download windows opentrack installer from the [releases](https://github.com/opentrack/opentrack/releases)
+- 2: run the installer exe inside the prefix of your game install
+- 3: [ incomplete ] 
+
 [you are now done with headtracking, handy link to next section](https://github.com/ChaosRifle/DCS-on-Linux/wiki/Installation#udev-rules)
+
 
 ### linuxtrack
 > [!note]
