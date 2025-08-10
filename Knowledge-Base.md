@@ -40,3 +40,4 @@ See [Troubleshooting](https://github.com/ChaosRifle/DCS-on-Linux/wiki/Troublesho
 > [!note]
 > proton **IS** wine, modified. everything from wine mirrored in proton. 
 ### UMU (standalone proton)
+umu proton is just proton bundled up with the steam runtime (sniper at time of writing) so it can run standalone without steam itself. basically just proton when run on a non-steam game
