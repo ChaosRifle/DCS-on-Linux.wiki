@@ -146,7 +146,7 @@
 - Proton Experimental (2025/07/27)
 
 
-#### current required launch arguments
+## current required launch arguments
 - ``WINE_SIMULATE_WRITECOPY=1`` for F4's hbui.exe to work correctly
 - ``WINEDLLOVERRIDES='wbemprox=n'`` for .. some reason. If you remember, ping chaos or open a PR.
 
