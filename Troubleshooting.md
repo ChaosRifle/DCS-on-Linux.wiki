@@ -76,6 +76,14 @@
 > - this is the launcher, it doesn't render properly. use launch parameter '--no-launcher' or an options.lua 
 
 > [!important]
+> #### (date unknown) **game launches to a black screen entirely**
+> - this is the native voice chat. uncommon issue, fix must be reapplied every time the file(not the game) gets an update. this will disable your vanilla voip entirely, but its crap and everyone uses SRS so its no real loss
+> - comment out ``../drive_c/Program Files/Eagle Dynamics/DCS World/MissionEditor/modules/Options/optionsDb.lua`` lines 118-131 and line 455. if these numbers change, please notify a maintainer.
+> <img alt="voip bug" src="https://github.com/user-attachments/assets/450e4fe8-4b64-42eb-a099-a117cc646aa6" />
+> <img alt="voip bug 2" src="https://github.com/user-attachments/assets/2a3fae47-9dfd-415d-8229-3b995a627164" />
+
+
+> [!important]
 > #### (date unknown) **puffy non-continuous contrails and smoke trails**
 > - Currently unfixable, however there is a lead on starting opentrack in the same prefix, first, somehow fixing it, but turning the entire game green. Investigation required. Current work to resolve this [here](https://github.com/doitsujin/dxvk/issues/4327#issuecomment-3109439142).
 > - (2025/08/07) steam version running Proton Experimental appears to fix this issue now
@@ -106,7 +114,7 @@
 > - WINEDLLOVERRIDES are needed, specifically ``wbemprox=n`` and in rare cases ``msdmo=n``. see [current required overrides](https://github.com/ChaosRifle/DCS-on-Linux/wiki/Troubleshooting#current-required-launch-arguments) for the usual list.
 
 > [!important]
-> #### (date unknown) **AH-64D Apache crashes game when you slot in**
+> #### (date unknown) **slotting into AH-64D Apache crashes game**
 > - missing font ``seguisym.ttf``, either get a copy from a VM/box/internet (stored in ``C:/Windows/Fonts``) or rename an existing font with the required symbols
 > - install the font file to your prefix's ``drive_c/windows/fonts/`` folder
 
