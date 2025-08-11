@@ -1,7 +1,7 @@
 # Welcome to the DCS-on-Linux wiki!
 Join the [matrix](https://matrix.to/#/#dcs-on-linux:matrix.org) server for more help!
 
-## Contents
+## Contents:
 ### Installation
 * [Install guides](https://github.com/ChaosRifle/DCS-on-Linux/wiki/Installation)
 
