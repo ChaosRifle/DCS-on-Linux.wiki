@@ -55,6 +55,7 @@
 > [!important]
 > #### (2025/05/25) **srs version 2.2.x.x and up do not function**
 > - the dotnet8 refactor appears to have removed the fix from [issue 621](https://github.com/ciribob/DCS-SimpleRadioStandalone/issues/621), resulting in it no longer working. other info can be found in the srs discord on [this thread](https://discord.com/channels/298054423656005632/1391492248574885918), and the [new issue is here](https://github.com/ciribob/DCS-SimpleRadioStandalone/issues/800).
+> - Possibly fixed as of 2.3.0.1, user reports vary, needs further testing and information
 
 # Linux issues
 > [!important]
