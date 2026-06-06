@@ -218,6 +218,11 @@ old resources that contain older, less useful, or duplicate information, but may
 > #### (2026/3/24) **Wayland scaling breaks HBUI.exe and some icons**
 > - possible workaround: run in gamescope
 
+> [!important]
+> #### (2024/7/11) **--force-enable-VR and --force-disable-VR clobber --no-launcher**
+> - use of either of the vr launch args will break use of the no-launcher argument. 
+> - workaround: edit your (options.lua)[https://github.com/ChaosRifle/DCS-on-Linux/wiki/Knowledge-Base#optionslua] or game settings to disable the launcher. in game: main menu > settings > misc > ``Launcher on start``. for the file, under ``[]"miscellaneous"] = {`` edit the existing entry for ``["launcher"] = false,`` to be false. if it doesnt exist, add it.
+
 
 # AMD issues
 
