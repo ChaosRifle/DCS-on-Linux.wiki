@@ -24,6 +24,8 @@
 ### IC (integrity check)
 ### ED (eagle dynamics, developer of the game)
 ### SRS (Simple Radio Standalone, by Ciribob)
+### options.lua
+this is the file on disk that contains the in-game settings, at ``$PREFIX/drive_c/users/chaos/Saved Games/DCS/Config/options.lua``. often mentioned when referring to disabling the launcher
 
 # Linux terms:
 ### case-folding (case-insensitivity for file systems)
