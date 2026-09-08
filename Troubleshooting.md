@@ -278,7 +278,7 @@ old resources that contain older, less useful, or duplicate information, but may
 > [!important]
 > #### (2026/08/26) **start here popup wont load thus prevents main menu interaction**
 > - seems to have several causes - wine stable will crash the component, and wine staging can be severely delayed in the popup sometimes. Both times will result in a black horizontal line on the lower third of the screen.
-> - solution: run the ``startherefixer.sh``(``helper`` > ``troubleshooting`` > ``fix starthere breaking main menu``), or, manually disable the on-boot popup in (options.lua,)[https://github.com/ChaosRifle/DCS-on-Linux/wiki/Knowledge-Base#optionslua] under ``["miscellaneous"] = {``, edit the entry for ``["push_starthere"] = true,`` to ``false``
+> - solution: run the ``startherefixer.sh``(``helper`` > ``troubleshooting`` > ``fix starthere breaking main menu``), or, manually disable the on-boot popup in (options.lua)[https://github.com/ChaosRifle/DCS-on-Linux/wiki/Knowledge-Base#optionslua] , under ``["miscellaneous"] = {``, edit the entry for ``["push_starthere"] = true,`` to ``false``
 
 
 # AMD issues
